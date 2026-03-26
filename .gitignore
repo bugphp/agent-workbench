@@ -1,0 +1,12 @@
+.idea/
+node_modules/
+dist/
+.vite/
+.env.local
+.env.*.local
+.env
+.npm-cache/
+.data/
+.tmp-tests/
+*.log
+.DS_Store
